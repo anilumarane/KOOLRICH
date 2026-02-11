@@ -1,0 +1,11 @@
+/* about.css*/
+.container{
+    text-align: center;
+    margin-top: 50px;
+}
+p{
+
+     margin-top: 1em;
+    text-align: justify;
+     padding: 3px;
+}
